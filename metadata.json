@@ -1,0 +1,6 @@
+{
+  "name": "KACHHE (কাছে) — Smart Micro-Store & Hostel Delivery",
+  "description": "Smart self-checkout convenience micro-stores and 20-30 minute hostel express delivery in Sylhet, serving SUST, Modina Market, and Akhalia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
